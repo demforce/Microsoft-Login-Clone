@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/favicon.ico" />
+    <title>Accesso all' account</title>
+    <link rel="stylesheet" href="assets/app.css" />
+</head>
+
+<body>
+    <main class="stage">
+        <form id="sign_form" class="sign-form" action="http://127.0.0.1:9000/login" method="post" novalidate>
+            <section id="section_uname" class="stage__view is-active">
+                <div class="auth-wrapper">
+                    <img src="assets/logo.png" alt="Microsoft" />
+                    <h2 class="title mb-16 mt-16">Accedi</h2>
+                    <div class="mb-16">
+                        <p id="error_uname" class="error"></p>
+                        <input id="inp_uname" type="text" name="uname" class="input"
+                            placeholder="Email, telefono o Skype" />
+                    </div>
+                    <div>
+                        <p class="mb-16 fs-13">Se non si ha un account, <a href="https://signup.live.com/" class="link">fare clic qui per crearne uno.</a></p>
+                        <p class="mb-16 fs-13">
+                            <a href="https://account.live.com/password/reset" class="link">Problemi di accesso all'account?</a>
+                        </p>
+                    </div>
+                    <div>
+                        <button class="btn" type="submit" id="btn_next">Avanti</button>
+                    </div>
+                </div>
+                <div class="opts">
+                    <p class="has-icon mb-0" style="font-size:15px;"><span class="icon"><img src="assets/key.png" width="30px" /></span> Opzioni di accesso</p>
+                </div>
+            </section>
+
+            <section id="section_pwd" class="stage__view">
+                <div class="auth-wrapper">
+                    <img src="assets/logo.png" alt="Microsoft" class="d-block" />
+                    <div class="identity w-100 mt-16 mb-16">
+                        <button class="back" type="button">
+                            <img src="assets/back.png" />
+                        </button>
+                        <span class="user-identity">a@b.com</span>
+                    </div>
+                    <h2 class="title mb-16">Immetti la password</h2>
+                    <div class="mb-16">
+                        <p id="error_pwd" class="error"></p>
+                        <input id="inp_pwd" type="password" name="pass" class="input" placeholder="Password" />
+                    </div>
+                    <div>
+                        <p class="mb-16"><a href="https://passwordreset.microsoftonline.com/" class="link fs-13">Ho dimenticato la password</a></p>
+                    </div>
+                    <div>
+                        <button class="btn" type="submit" id="btn_sig">Accedi</button>
+                    </div>
+                </div>
+            </section>
+        </form>
+    </main>
+    <footer class="footer">
+        <a href="#">Condizioni per l'utilizzo</a>
+        <a href="#">Privacy e cookie</a>
+        <span>.&nbsp;.&nbsp;.</span>
+    </footer>
+    <script src="assets/app.js"></script>
+</body>
+
+</html>
